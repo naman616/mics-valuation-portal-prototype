@@ -6,6 +6,9 @@
 // Static hosts that serve 404.html for unknown paths: retry with ".html" (or "dashboard.html" for a portal folder).
 (function () {
   var p = '/' + location.pathname.replace(/^[\/\\]+/, ''), tail = location.search + location.hash;
+  // GitHub project sites live under /<repo>/, so point "home" there.
+  var root = /\.github\.io$/.test(location.hostname) ? '/' + p.split('/')[1] + '/' : '/';
+  document.getElementById('home').href = root + 'index.html';
   if (/\.[a-z0-9]+$/i.test(p)) return;
   var next = /\/$/.test(p) ? p + 'dashboard.html' : p + '.html';
   if (p === '/' ) next = '/index.html';
