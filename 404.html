@@ -5,7 +5,7 @@
 <script>
 // Static hosts that serve 404.html for unknown paths: retry with ".html" (or "dashboard.html" for a portal folder).
 (function () {
-  var p = location.pathname, tail = location.search + location.hash;
+  var p = '/' + location.pathname.replace(/^[\/\\]+/, ''), tail = location.search + location.hash;
   if (/\.[a-z0-9]+$/i.test(p)) return;
   var next = /\/$/.test(p) ? p + 'dashboard.html' : p + '.html';
   if (p === '/' ) next = '/index.html';
