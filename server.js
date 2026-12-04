@@ -7,7 +7,7 @@ const isFile = p => fs.existsSync(p) && fs.statSync(p).isFile();
 function resolve(urlPath) {
   let dec;
   try { dec = decodeURIComponent(urlPath); } catch (e) { return null; }
-  if (dec.includes('\0') || dec.split(/[\/]/).some(s => s.startsWith('.'))) return null; // no dotfiles or ".."
+  if (dec.includes('\0') || dec.includes('\\') || dec.split('/').some(s => s.startsWith('.'))) return null; // no backslashes, dotfiles or ".."
   const p = path.join(ROOT, dec), rel = path.relative(ROOT, p);
   if (rel.startsWith('..') || path.isAbsolute(rel)) return null;
   for (const c of [p, p + '.html', path.join(p, 'index.html'), path.join(p, 'dashboard.html')]) if (isFile(c)) return c;
