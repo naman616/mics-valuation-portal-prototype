@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valuations | MICS Prototype</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/styles.css">
+<script src="../assets/vendor/lucide.min.js"></script>
+</head><body data-role="admin">
+<main id="main">
+<div class="panel-title"><div><h1 style="margin:0">Valuations</h1></div><div class="btn-row"></div></div><div style="height:24px"></div><div class="tbl-wrap"><table><thead><tr><th>Report</th><th>Tier</th><th>Business</th><th>Valuer</th><th>Action</th></tr></thead><tbody><tr><td>V-201</td><td><span class="badge navy">Certified</span></td><td>Managed IT services provider</td><td>Unassigned</td><td><button class="btn sm navy" data-modal="assign">Assign valuer</button></td></tr><tr><td>V-202</td><td><span class="badge ok">Verified</span></td><td>Specialty café</td><td>-</td><td>-</td></tr><tr><td>V-203</td><td><span class="badge ">Instant</span></td><td>Boutique fitness studio</td><td>-</td><td>-</td></tr></tbody></table></div><div class="modal" id="assign" role="dialog" aria-modal="true" aria-label="Assign a MICS valuer" data-msg="Valuer assigned (sample)." data-done="Assigned"><div class="box"><h3>Assign a MICS valuer</h3><div class="field"><label for="fo3v2b">Valuer</label><select id="fo3v2b" ><option>Sample Valuer A</option><option>Sample Valuer B</option></select></div><div class="btn-row" style="margin-top:16px"><button class="btn red" data-confirm>Assign</button><button class="btn ghost" data-close>Cancel</button></div></div></div>
+</main>
+<script src="../data/valuation.js"></script><script src="../data/listings.js"></script><script src="../data/users.js"></script><script src="../data/deals.js"></script>
+<script src="../js/app.js"></script>
+</body></html>

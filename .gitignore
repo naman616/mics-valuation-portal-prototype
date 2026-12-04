@@ -1,0 +1,5 @@
+.claude/
+.impeccable/
+node_modules/
+# Confidential corporate profile: keep out of the public repo
+assets/profile/

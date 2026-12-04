@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User verification | MICS Prototype</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../css/styles.css">
+<script src="../assets/vendor/lucide.min.js"></script>
+</head><body data-role="admin">
+<main id="main">
+<div class="panel-title"><div><h1 style="margin:0">User verification queue</h1></div><div class="btn-row"><span class="tag-planned" title="Automated sanctions screening." tabindex="0">Planned feature</span></div></div><div style="height:24px"></div><div class="tbl-wrap"><table><thead><tr><th>User</th><th>Type</th><th>Documents</th><th>Sanctions screening</th><th>Action</th></tr></thead><tbody><tr><td>Sample Buyer 7</td><td>Buyer (KYC)</td><td>ID, proof of funds</td><td><span class="badge ok">Clear</span></td><td><button class="btn sm ok" data-toast="Approved (sample)." data-done="Approved" data-row>Approve</button> <button class="btn sm bad" data-toast="Rejected (sample)." data-done="Rejected" data-row>Reject</button></td></tr><tr><td>Sample Seller 4</td><td>Seller (KYB)</td><td>Licence, owner ID</td><td><span class="badge warn">Pending</span></td><td><button class="btn sm ok" data-toast="Approved (sample)." data-done="Approved" data-row>Approve</button> <button class="btn sm bad" data-toast="Rejected (sample)." data-done="Rejected" data-row>Reject</button></td></tr></tbody></table></div>
+</main>
+<script src="../data/valuation.js"></script><script src="../data/listings.js"></script><script src="../data/users.js"></script><script src="../data/deals.js"></script>
+<script src="../js/app.js"></script>
+</body></html>

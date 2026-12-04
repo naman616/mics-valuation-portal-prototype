@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | MICS Prototype</title>
+<style>body{font-family:system-ui,Arial,sans-serif;background:#F6F7FB;color:#4B5568;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}main{text-align:center;padding:24px}h1{color:#0E1B33}a{display:inline-block;background:#E92526;color:#fff;padding:12px 24px;border-radius:99px;text-decoration:none;font-weight:700}</style></head>
+<body><main id="m"><h1>Page not found</h1><p>That page does not exist in this prototype.</p><a href="/index.html" id="home">Go to the home page</a></main>
+<script>
+// Static hosts that serve 404.html for unknown paths: retry with ".html" (or "dashboard.html" for a portal folder).
+(function () {
+  var p = location.pathname, tail = location.search + location.hash;
+  if (/\.[a-z0-9]+$/i.test(p)) return;
+  var next = /\/$/.test(p) ? p + 'dashboard.html' : p + '.html';
+  if (p === '/' ) next = '/index.html';
+  document.getElementById('m').hidden = true;
+  location.replace(next + tail);
+})();
+</script></body></html>

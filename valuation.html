@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free valuation | MICS Prototype</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/styles.css">
+<script src="assets/vendor/lucide.min.js"></script>
+</head><body data-role="public">
+<main id="main">
+
+<section class="page-head"><div class="container"><div class="eyebrow">Free valuation</div><h1>What could your business be worth?</h1><hr class="rule"><p class="lead">Answer six questions for an indicative AED range and Business Health Score.</p></div></section>
+<section class="section "><div class="container"><div class="grid g2" style="align-items:start"><div class="card"><form id="valForm"><div class="form-grid">
+<div class="field"><label for="sector">Sector</label><select id="sector" name="sector"></select></div>
+<div class="field"><label for="emirate">Emirate</label><select id="emirate" name="emirate"></select></div>
+<div class="field"><label for="revenue">Annual revenue (AED)</label><input id="revenue" name="revenue" type="number" min="0" value="3000000" required></div>
+<div class="field"><label for="profit">Annual net profit (AED)</label><input id="profit" name="profit" type="number" min="0" value="700000" required></div>
+<div class="field"><label for="years">Years trading</label><input id="years" name="years" type="number" min="0" value="6" required></div>
+<div class="field"><label for="licence">Licence type</label><select id="licence" name="licence"><option value="mainland">Mainland</option><option value="freezone">Free zone</option></select></div></div>
+<button class="btn red" type="submit">Calculate estimate</button></form></div>
+<div><div class="card" id="valResult" hidden></div><div class="card grey" id="valHint"><h3>Your result appears here</h3><p>Figures use placeholder sector multiples for this demonstration. <span class="sample">Sample</span></p></div></div></div>
+<script>document.addEventListener('submit',function(){var h=document.getElementById('valHint');if(h)h.hidden=true},true)</script></div></section>
+<section class="section alt"><div class="container"><div class="" style="margin-bottom:32px"><div class="eyebrow">Go further</div><h2>Three valuation tiers</h2><hr class="rule"></div><div class="grid g3"><div class="card"><h3 style="margin-top:0px">Instant, Free</h3><p style="margin:0">Indicative range from the answers above.</p></div><div class="card"><h3 style="margin-top:0px">Verified, Paid</h3><p style="margin:0">Documents checked against your financials by our team.</p></div><div class="card"><h3 style="margin-top:0px">Certified, Premium</h3><p style="margin:0">Prepared and signed by MICS valuers for negotiations and lenders.</p></div></div><p style="margin-top:24px"><a class="btn navy" href="pricing.html">Compare tiers</a></p></div></section>
+</main>
+<script src="data/valuation.js"></script><script src="data/listings.js"></script><script src="data/users.js"></script><script src="data/deals.js"></script>
+<script src="js/app.js"></script>
+</body></html>

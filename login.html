@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | MICS Prototype</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/styles.css">
+<script src="assets/vendor/lucide.min.js"></script>
+</head><body data-role="public">
+<main id="main">
+
+<section class="page-head"><div class="container"><div class="eyebrow">Log in</div><h1>Welcome back</h1><hr class="rule"><p class="lead">Choose a demo account below. Any password works.</p></div></section>
+<section class="section "><div class="container"><div class="grid g2" style="align-items:start"><div class="card"><form id="loginForm"><div class="field"><label for="email">Email</label><input id="email" type="email" value="seller@demo.mics" required></div><div class="field"><label for="pw">Password</label><input id="pw" type="password" value="demo" required></div><button class="btn red" type="submit">Log in</button> <a href="register.html" style="margin-left:16px">Create an account</a></form></div>
+<div class="demo-box"><h3>Demo accounts</h3><p class="muted">Click one to fill the form. Admin and Partner use this same page.</p>
+<script>document.write(MICS_USERS.map(function(u){return '<button type="button" data-email="'+u.email+'"><span><b>'+u.label+'</b></span><span class="muted">'+u.email+'</span></button>'}).join(''))</script></div></div></div></section>
+</main>
+<script src="data/valuation.js"></script><script src="data/listings.js"></script><script src="data/users.js"></script><script src="data/deals.js"></script>
+<script src="js/app.js"></script>
+</body></html>
